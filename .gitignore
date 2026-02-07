@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.continue/
+.kiro/
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.hypothesis/
+*.cover
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Project specific
+*.db
+attendance_images/
+attendance_history/
+training_reports/
+Models/*.pkl
+Models/facemodel.pkl
+Models/facemodel_info.pkl
